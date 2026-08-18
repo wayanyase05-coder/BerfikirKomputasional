@@ -1,0 +1,10 @@
+{
+  "name": "Computational Thinking Challenge",
+  "description": "Game edukasi interaktif Berpikir Komputasional (Dekomposisi, Pola, Abstraksi, Algoritma) untuk Koding & Kecerdasan Artifisial Kelas X SMK dengan dukungan Kamera IFP dan Mode Battle.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
